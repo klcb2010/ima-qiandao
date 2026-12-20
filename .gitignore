@@ -4,5 +4,7 @@ checkin.err
 result.json
 checkin.log
 login_qr.png
+SMTP授权码.txt
+*.ps1
 __pycache__/
 *.pyc
