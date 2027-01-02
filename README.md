@@ -1,4 +1,4 @@
-# ima-qiandao —— ima 每日算力自动签到
+# ima-qiandao —— ima 每日算力自动签到------2027年签到未开启
 
 ima（ima.copilot）「每日登录福利」自动领取：GitHub Actions 每天定时签到，部署全程只需扫码一次，之后零人工。
 
